@@ -12,23 +12,25 @@
   opacity: 1;
   visibility: visible;
   transform-origin: 50% 72%;
-  filter: drop-shadow(0 1.4rem 1.2rem rgba(78, 64, 49, .12)) saturate(.9);
-  transition: transform 130ms ease-out, filter 300ms ease;
+  filter: drop-shadow(0 1.4rem 1.2rem rgba(78, 64, 49, 0.12)) saturate(0.9);
+  transition:
+    transform 130ms ease-out,
+    filter 300ms ease;
 }
 
 :host-context(.camellia-button:hover) .camellia-art,
 :host-context(.camellia-button:focus-visible) .camellia-art {
-  transform: translateY(-.35rem) rotate(-1deg);
+  transform: translateY(-0.35rem) rotate(-1deg);
 }
 
 :host-context(.camellia-button:active) .camellia-art,
 :host-context(.camellia-button.is-pressed) .camellia-art {
-  transform: translateY(.12rem) scale(.97) rotate(.8deg);
+  transform: translateY(0.12rem) scale(0.97) rotate(0.8deg);
 }
 
 :host(.is-open) .camellia-art {
-  filter: drop-shadow(0 1.25rem 1rem rgba(78, 47, 39, .16)) saturate(1.06);
-  transform: translateY(-.3rem) scale(1.015);
+  filter: drop-shadow(0 1.25rem 1rem rgba(78, 47, 39, 0.16)) saturate(1.06);
+  transform: translateY(-0.3rem) scale(1.015);
 }
 
 .flower-head {
@@ -51,7 +53,7 @@
   stroke: #5b5144;
   stroke-linecap: round;
   stroke-width: 12;
-  opacity: .2;
+  opacity: 0.2;
 }
 
 .stem {
@@ -59,7 +61,7 @@
   stroke: url(#stemFill);
   stroke-linecap: round;
   stroke-width: 7;
-  opacity: .88;
+  opacity: 0.88;
 }
 
 .stem-highlight {
@@ -67,14 +69,14 @@
   stroke: #b4ae83;
   stroke-linecap: round;
   stroke-width: 1.6;
-  opacity: .48;
+  opacity: 0.48;
 }
 
 .leaf {
   stroke: #203e2e;
   stroke-width: 1.2;
   stroke-linejoin: round;
-  opacity: .96;
+  opacity: 0.96;
 }
 
 .leaf-vein {
@@ -82,38 +84,52 @@
   stroke: #b1bd84;
   stroke-linecap: round;
   stroke-width: 2.2;
-  opacity: .72;
+  opacity: 0.72;
 }
 
 .sepal {
   fill: #708263;
   stroke: #526c55;
-  stroke-width: .9;
-  opacity: .78;
+  stroke-width: 0.9;
+  opacity: 0.78;
 }
 
 .petal {
-  stroke: rgba(125, 73, 79, .62);
+  stroke: rgba(125, 73, 79, 0.62);
   stroke-linejoin: round;
   stroke-width: 1;
-  opacity: .92;
+  opacity: 0.92;
 }
 
-.petal-ring { transform-box: view-box; }
-.leaf-gloss { pointer-events: none; opacity: .75; }
-.side-veins { stroke-width: 1.2; opacity: .58; }
+.petal-ring {
+  transform-box: view-box;
+}
+.leaf-gloss {
+  pointer-events: none;
+  opacity: 0.75;
+}
+.side-veins {
+  stroke-width: 1.2;
+  opacity: 0.58;
+}
 
 .petal-veins {
   fill: none;
-  stroke: rgba(255, 238, 216, .36);
+  stroke: rgba(255, 238, 216, 0.36);
   stroke-linecap: round;
   stroke-width: 1.6;
-  opacity: .78;
+  opacity: 0.78;
 }
 
-.petal-outer { opacity: .73; }
-.petal-middle { opacity: .84; }
-.petal-inner { opacity: .94; }
+.petal-outer {
+  opacity: 0.73;
+}
+.petal-middle {
+  opacity: 0.84;
+}
+.petal-inner {
+  opacity: 0.94;
+}
 
 .stamen-center,
 .stamen-extra {
@@ -123,10 +139,22 @@
   stroke-linejoin: round;
 }
 
-.stamen-center { stroke-width: 2.2; }
-.stamen-extra { stroke-width: 2; }
-.stamen-base { fill: rgba(228, 181, 111, .78); stroke: rgba(151, 105, 64, .54); stroke-width: 1; }
-.stamen-anthers { fill: #f1c45f; stroke: #8e613b; stroke-width: 1.1; }
+.stamen-center {
+  stroke-width: 2.2;
+}
+.stamen-extra {
+  stroke-width: 2;
+}
+.stamen-base {
+  fill: rgba(228, 181, 111, 0.78);
+  stroke: rgba(151, 105, 64, 0.54);
+  stroke-width: 1;
+}
+.stamen-anthers {
+  fill: #f1c45f;
+  stroke: #8e613b;
+  stroke-width: 1.1;
+}
 
 .stem-branch,
 .stem-branch-highlight {
@@ -135,31 +163,80 @@
   stroke-linejoin: round;
 }
 
-.stem-branch { stroke: url(#stemFill); stroke-width: 4.8; opacity: .9; }
-.stem-branch-highlight { stroke: #b4ae83; stroke-width: 1; opacity: .42; }
-.camellia-bud .bud-sepal { fill: #627a54; stroke: #425e46; stroke-width: 1.3; }
-.camellia-bud .bud-petal { fill: url(#petalBack); stroke: #a65c61; stroke-width: 1; }
-.camellia-bud .bud-fold { fill: none; stroke: #fff0df; stroke-linecap: round; stroke-width: 1.2; opacity: .8; }
+.stem-branch {
+  stroke: url(#stemFill);
+  stroke-width: 4.8;
+  opacity: 0.9;
+}
+.stem-branch-highlight {
+  stroke: #b4ae83;
+  stroke-width: 1;
+  opacity: 0.42;
+}
+.camellia-bud .bud-sepal {
+  fill: #627a54;
+  stroke: #425e46;
+  stroke-width: 1.3;
+}
+.camellia-bud .bud-petal {
+  fill: url(#petalBack);
+  stroke: #a65c61;
+  stroke-width: 1;
+}
+.camellia-bud .bud-fold {
+  fill: none;
+  stroke: #fff0df;
+  stroke-linecap: round;
+  stroke-width: 1.2;
+  opacity: 0.8;
+}
 
-:host(.is-animating.press-phase-a) .camellia-art { animation: camellia-press-a .28s steps(5, end); }
-:host(.is-animating.press-phase-b) .camellia-art { animation: camellia-press-b .28s steps(5, end); }
-:host(.is-animating) .petal-ring-inner { animation: inner-petal-flash .28s ease-out both; }
+:host(.is-animating.press-phase-a) .camellia-art {
+  animation: camellia-press-a 0.28s steps(5, end);
+}
+:host(.is-animating.press-phase-b) .camellia-art {
+  animation: camellia-press-b 0.28s steps(5, end);
+}
+:host(.is-animating) .petal-ring-inner {
+  animation: inner-petal-flash 0.28s ease-out both;
+}
 
 @keyframes camellia-press-a {
-  0% { transform: translateY(0) scale(1); }
-  40% { transform: translateY(12px) scale(.89, .86); }
-  72% { transform: translateY(-3px) scale(1.04, .99); }
-  100% { transform: translateY(0) scale(1); }
+  0% {
+    transform: translateY(0) scale(1);
+  }
+  40% {
+    transform: translateY(12px) scale(0.89, 0.86);
+  }
+  72% {
+    transform: translateY(-3px) scale(1.04, 0.99);
+  }
+  100% {
+    transform: translateY(0) scale(1);
+  }
 }
 
 @keyframes camellia-press-b {
-  0% { transform: translateY(0) scale(1); }
-  40% { transform: translateY(12px) scale(.89, .86); }
-  72% { transform: translateY(-3px) scale(1.04, .99); }
-  100% { transform: translateY(0) scale(1); }
+  0% {
+    transform: translateY(0) scale(1);
+  }
+  40% {
+    transform: translateY(12px) scale(0.89, 0.86);
+  }
+  72% {
+    transform: translateY(-3px) scale(1.04, 0.99);
+  }
+  100% {
+    transform: translateY(0) scale(1);
+  }
 }
 
 @keyframes inner-petal-flash {
-  0%, 100% { opacity: 1; }
-  35% { opacity: .68; }
+  0%,
+  100% {
+    opacity: 1;
+  }
+  35% {
+    opacity: 0.68;
+  }
 }

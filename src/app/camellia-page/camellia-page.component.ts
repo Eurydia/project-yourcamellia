@@ -1,14 +1,24 @@
-import { ChangeDetectionStrategy, Component, computed, OnDestroy, signal } from '@angular/core';
-import { CamelliaFlowerComponent } from '../camellia-flower/camellia-flower.component';
-import { CamelliaLetterComponent } from '../camellia-letter/camellia-letter.component';
-import { GardenBackgroundComponent } from '../garden-background/garden-background.component';
+import {
+  ChangeDetectionStrategy,
+  Component,
+  computed,
+  type OnDestroy,
+  signal,
+} from "@angular/core";
+import { CamelliaFlowerComponent } from "../camellia-flower/camellia-flower.component";
+import { CamelliaLetterComponent } from "../camellia-letter/camellia-letter.component";
+import { GardenBackgroundComponent } from "../garden-background/garden-background.component";
 
 @Component({
-  selector: 'app-camellia-page',
+  selector: "app-camellia-page",
   standalone: true,
-  imports: [CamelliaFlowerComponent, GardenBackgroundComponent, CamelliaLetterComponent],
-  templateUrl: './camellia-page.component.html',
-  styleUrl: './camellia-page.component.css',
+  imports: [
+    CamelliaFlowerComponent,
+    GardenBackgroundComponent,
+    CamelliaLetterComponent,
+  ],
+  templateUrl: "./camellia-page.component.html",
+  styleUrl: "./camellia-page.component.css",
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class CamelliaPageComponent implements OnDestroy {
@@ -17,15 +27,17 @@ export class CamelliaPageComponent implements OnDestroy {
   readonly presses = signal(0);
   readonly letterOpen = signal(false);
   readonly isAnimating = signal(false);
-  readonly pressPhase = signal<'a' | 'b'>('a');
-  readonly remainingPresses = computed(() => this.totalPresses - this.presses());
+  readonly pressPhase = signal<"a" | "b">("a");
+  readonly remainingPresses = computed(
+    () => this.totalPresses - this.presses(),
+  );
 
   pressCamellia(): void {
     if (this.letterOpen()) {
       return;
     }
 
-    this.pressPhase.update((phase) => (phase === 'a' ? 'b' : 'a'));
+    this.pressPhase.update((phase) => (phase === "a" ? "b" : "a"));
     this.isAnimating.set(true);
     if (this.animationTimer) {
       clearTimeout(this.animationTimer);

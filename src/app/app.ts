@@ -1,10 +1,10 @@
-import { Component } from '@angular/core';
-import { CamelliaPageComponent } from './camellia-page/camellia-page.component';
+import { Component } from "@angular/core";
+import { CamelliaPageComponent } from "./camellia-page/camellia-page.component";
 
 @Component({
-  selector: 'app-root',
+  selector: "app-root",
   imports: [CamelliaPageComponent],
-  templateUrl: './app.html',
-  styleUrl: './app.css',
+  templateUrl: "./app.html",
+  styleUrl: "./app.css",
 })
 export class App {}
