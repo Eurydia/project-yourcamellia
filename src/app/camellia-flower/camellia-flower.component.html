@@ -1,0 +1,154 @@
+<svg
+          class="camellia-art"
+          viewBox="0 0 360 620"
+          role="img"
+          aria-label="A Victorian camellia flower"
+        >
+          <defs>
+            <linearGradient id="stemFill" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#294234" />
+              <stop offset=".48" stop-color="#61734b" />
+              <stop offset="1" stop-color="#263d31" />
+            </linearGradient>
+            <linearGradient id="leafFill" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#6f895d" />
+              <stop offset=".38" stop-color="#3d6749" />
+              <stop offset="1" stop-color="#1d3e30" />
+            </linearGradient>
+            <linearGradient id="leafGloss" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#e6e8bb" stop-opacity=".52" />
+              <stop offset=".42" stop-color="#c8d19c" stop-opacity=".18" />
+              <stop offset="1" stop-color="#c8d19c" stop-opacity="0" />
+            </linearGradient>
+            <radialGradient id="petalBack" cx="37%" cy="22%" r="86%">
+              <stop offset="0" stop-color="#fff5e9" />
+              <stop offset=".48" stop-color="#e9b7aa" />
+              <stop offset="1" stop-color="#a64a58" />
+            </radialGradient>
+            <radialGradient id="petalRose" cx="34%" cy="21%" r="88%">
+              <stop offset="0" stop-color="#ffe9dc" />
+              <stop offset=".45" stop-color="#d98782" />
+              <stop offset="1" stop-color="#7b2e3c" />
+            </radialGradient>
+            <radialGradient id="petalLight" cx="33%" cy="20%" r="88%">
+              <stop offset="0" stop-color="#fffaf0" />
+              <stop offset=".56" stop-color="#efc8b7" />
+              <stop offset="1" stop-color="#b35a64" />
+            </radialGradient>
+            <filter id="flowerShadow" x="-30%" y="-30%" width="160%" height="180%">
+              <feDropShadow dx="0" dy="14" stdDeviation="10" flood-color="#503333" flood-opacity=".2" />
+            </filter>
+            <filter id="watercolorWash" x="-12%" y="-12%" width="124%" height="124%">
+              <feTurbulence
+                type="fractalNoise"
+                baseFrequency=".035 .06"
+                numOctaves="2"
+                seed="7"
+                result="pigmentNoise"
+              />
+              <feDisplacementMap
+                in="SourceGraphic"
+                in2="pigmentNoise"
+                scale="3"
+                xChannelSelector="R"
+                yChannelSelector="G"
+              />
+              <feGaussianBlur stdDeviation=".16" />
+            </filter>
+          </defs>
+
+          <g class="camellia-stemwork" filter="url(#watercolorWash)">
+            <path class="stem-outline" d="M180 253C169 302 187 344 178 386C166 435 185 474 175 514C168 546 173 579 164 608" />
+            <path class="stem" d="M180 253C169 302 187 344 178 386C166 435 185 474 175 514C168 546 173 579 164 608" />
+            <path class="stem-highlight" d="M178 272C173 318 183 353 175 391C168 435 180 470 172 511C169 545 171 573 165 594" />
+            <path class="stem-branch" d="M178 362C154 345 135 323 118 300M177 420C200 400 222 382 246 369M175 476C151 459 131 439 113 417M172 532C193 516 214 499 238 485" />
+            <path class="stem-branch-highlight" d="M176 360C155 343 138 324 123 306M179 421C202 400 222 385 241 374M173 477C153 458 135 442 118 423M170 533C192 516 212 501 233 490" />
+
+            <path class="leaf leaf-left" fill="url(#leafFill)" d="M178 361L169 353L168 347L160 346L157 339L149 338L146 331L138 331L133 324L124 327L117 320L107 324C111 349 134 369 168 374C176 375 182 369 178 361Z" />
+            <path class="leaf leaf-right" fill="url(#leafFill)" d="M180 418C196 398 215 382 236 373L241 379L249 375L253 382L262 379L266 387L275 386L279 394L287 398C271 416 249 427 225 431C206 433 188 429 179 425C176 423 177 420 180 418Z" />
+            <path class="leaf leaf-left" fill="url(#leafFill)" d="M175 472C158 454 138 437 116 429L111 436L103 433L99 441L90 439L87 448L78 448L75 457L67 462C83 480 105 491 130 493C149 494 166 487 176 479C179 477 178 474 175 472Z" />
+            <path class="leaf leaf-right" fill="url(#leafFill)" d="M173 528C190 510 210 497 233 490L238 496L246 493L251 500L260 498L265 507L274 507L278 516L286 522C268 539 245 550 220 552C200 552 183 546 173 536C170 534 170 531 173 528Z" />
+            <path class="leaf leaf-left" fill="url(#leafFill)" d="M168 570C153 557 136 547 119 543L114 550L107 547L102 554L94 553L89 561L81 562L77 571L69 576C83 591 102 600 123 601C143 601 159 593 169 581C171 578 171 573 168 570Z" />
+            <path class="leaf-gloss" fill="url(#leafGloss)" d="M172 365C148 339 128 330 112 328C134 337 151 353 173 370ZM185 421C210 395 239 380 262 383C239 383 210 404 184 427ZM168 477C139 449 111 437 88 441C111 440 140 462 169 484ZM169 533C198 509 227 500 249 502C227 503 199 524 170 540ZM164 578C141 558 115 550 94 557C114 554 140 572 164 584Z" />
+            <path class="leaf-vein" d="M109 325C132 340 154 353 176 365M282 398C248 405 216 416 181 423M74 462C109 461 141 468 171 478M281 520C247 520 211 529 174 533M76 576C107 574 139 578 166 578" />
+            <path class="leaf-vein side-veins" d="M135 345l-4-11m19 22 1-12m64 72 5-12m20 6 9-10m-121 50-4-13m-18 17-8-9m149 56 5-11m20 3 8-9m-147 62-5-10m24 13 0-10" />
+
+            <g class="camellia-bud" transform="translate(117 301)">
+              <path class="bud-sepal" d="M-12 8Q-17-4-8-11L0-20 8-11Q17-4 12 8L0 15Z" />
+              <path class="bud-petal" d="M-9 5Q-13-7-5-15Q0-21 5-15Q13-7 9 5Q4 12 0 13Q-5 11-9 5Z" />
+              <path class="bud-fold" d="M-2-15Q1-6 0 8" />
+            </g>
+            <g class="camellia-bud" transform="translate(246 369) scale(.78)">
+              <path class="bud-sepal" d="M-12 8Q-17-4-8-11L0-20 8-11Q17-4 12 8L0 15Z" />
+              <path class="bud-petal" d="M-9 5Q-13-7-5-15Q0-21 5-15Q13-7 9 5Q4 12 0 13Q-5 11-9 5Z" />
+              <path class="bud-fold" d="M-2-15Q1-6 0 8" />
+            </g>
+          </g>
+          <path class="sepal" d="M155 244C165 258 176 266 180 279C184 266 195 258 205 244C194 251 188 254 180 254C172 254 166 251 155 244Z" />
+
+          <g class="flower-head" filter="url(#watercolorWash)">
+            <g class="petal-ring petal-ring-outer" transform="translate(180 174)">
+              <path class="petal petal-outer" fill="url(#petalBack)" d="M0 25C-24 9-67-30-77-73C-88-119-52-148-20-133C-4-125 1-104 0-83C5-107 24-132 48-125C81-115 88-82 68-48C49-15 19 16 0 25Z" />
+              <path class="petal petal-outer" fill="url(#petalRose)" transform="rotate(36)" d="M0 25C-24 9-67-30-77-73C-88-119-52-148-20-133C-4-125 1-104 0-83C5-107 24-132 48-125C81-115 88-82 68-48C49-15 19 16 0 25Z" />
+              <path class="petal petal-outer" fill="url(#petalLight)" transform="rotate(72)" d="M0 25C-24 9-67-30-77-73C-88-119-52-148-20-133C-4-125 1-104 0-83C5-107 24-132 48-125C81-115 88-82 68-48C49-15 19 16 0 25Z" />
+              <path class="petal petal-outer" fill="url(#petalBack)" transform="rotate(108)" d="M0 25C-24 9-67-30-77-73C-88-119-52-148-20-133C-4-125 1-104 0-83C5-107 24-132 48-125C81-115 88-82 68-48C49-15 19 16 0 25Z" />
+              <path class="petal petal-outer" fill="url(#petalRose)" transform="rotate(144)" d="M0 25C-24 9-67-30-77-73C-88-119-52-148-20-133C-4-125 1-104 0-83C5-107 24-132 48-125C81-115 88-82 68-48C49-15 19 16 0 25Z" />
+              <path class="petal petal-outer" fill="url(#petalLight)" transform="rotate(180)" d="M0 25C-24 9-67-30-77-73C-88-119-52-148-20-133C-4-125 1-104 0-83C5-107 24-132 48-125C81-115 88-82 68-48C49-15 19 16 0 25Z" />
+              <path class="petal petal-outer" fill="url(#petalBack)" transform="rotate(216)" d="M0 25C-24 9-67-30-77-73C-88-119-52-148-20-133C-4-125 1-104 0-83C5-107 24-132 48-125C81-115 88-82 68-48C49-15 19 16 0 25Z" />
+              <path class="petal petal-outer" fill="url(#petalRose)" transform="rotate(252)" d="M0 25C-24 9-67-30-77-73C-88-119-52-148-20-133C-4-125 1-104 0-83C5-107 24-132 48-125C81-115 88-82 68-48C49-15 19 16 0 25Z" />
+              <path class="petal petal-outer" fill="url(#petalLight)" transform="rotate(288)" d="M0 25C-24 9-67-30-77-73C-88-119-52-148-20-133C-4-125 1-104 0-83C5-107 24-132 48-125C81-115 88-82 68-48C49-15 19 16 0 25Z" />
+              <path class="petal petal-outer" fill="url(#petalBack)" transform="rotate(324)" d="M0 25C-24 9-67-30-77-73C-88-119-52-148-20-133C-4-125 1-104 0-83C5-107 24-132 48-125C81-115 88-82 68-48C49-15 19 16 0 25Z" />
+            </g>
+
+            <g class="petal-veins" transform="translate(180 174)" aria-hidden="true">
+              <path d="M0-43C-3-58-7-74-9-94M-6-67C-13-75-18-83-21-91M-4-59C3-71 7-81 8-91" />
+              <path transform="rotate(36)" d="M0-43C-3-58-7-74-9-94M-6-67C-13-75-18-83-21-91M-4-59C3-71 7-81 8-91" />
+              <path transform="rotate(72)" d="M0-43C-3-58-7-74-9-94M-6-67C-13-75-18-83-21-91M-4-59C3-71 7-81 8-91" />
+              <path transform="rotate(108)" d="M0-43C-3-58-7-74-9-94M-6-67C-13-75-18-83-21-91M-4-59C3-71 7-81 8-91" />
+              <path transform="rotate(144)" d="M0-43C-3-58-7-74-9-94M-6-67C-13-75-18-83-21-91M-4-59C3-71 7-81 8-91" />
+              <path transform="rotate(180)" d="M0-43C-3-58-7-74-9-94M-6-67C-13-75-18-83-21-91M-4-59C3-71 7-81 8-91" />
+              <path transform="rotate(216)" d="M0-43C-3-58-7-74-9-94M-6-67C-13-75-18-83-21-91M-4-59C3-71 7-81 8-91" />
+              <path transform="rotate(252)" d="M0-43C-3-58-7-74-9-94M-6-67C-13-75-18-83-21-91M-4-59C3-71 7-81 8-91" />
+              <path transform="rotate(288)" d="M0-43C-3-58-7-74-9-94M-6-67C-13-75-18-83-21-91M-4-59C3-71 7-81 8-91" />
+              <path transform="rotate(324)" d="M0-43C-3-58-7-74-9-94M-6-67C-13-75-18-83-21-91M-4-59C3-71 7-81 8-91" />
+            </g>
+
+            <g class="petal-ring petal-ring-middle" transform="translate(180 174) rotate(18) scale(.72)">
+              <path class="petal petal-middle" fill="url(#petalLight)" d="M0 25C-24 9-67-30-77-73C-88-119-52-148-20-133C-4-125 1-104 0-83C5-107 24-132 48-125C81-115 88-82 68-48C49-15 19 16 0 25Z" />
+              <path class="petal petal-middle" fill="url(#petalRose)" transform="rotate(45)" d="M0 25C-24 9-67-30-77-73C-88-119-52-148-20-133C-4-125 1-104 0-83C5-107 24-132 48-125C81-115 88-82 68-48C49-15 19 16 0 25Z" />
+              <path class="petal petal-middle" fill="url(#petalBack)" transform="rotate(90)" d="M0 25C-24 9-67-30-77-73C-88-119-52-148-20-133C-4-125 1-104 0-83C5-107 24-132 48-125C81-115 88-82 68-48C49-15 19 16 0 25Z" />
+              <path class="petal petal-middle" fill="url(#petalLight)" transform="rotate(135)" d="M0 25C-24 9-67-30-77-73C-88-119-52-148-20-133C-4-125 1-104 0-83C5-107 24-132 48-125C81-115 88-82 68-48C49-15 19 16 0 25Z" />
+              <path class="petal petal-middle" fill="url(#petalRose)" transform="rotate(180)" d="M0 25C-24 9-67-30-77-73C-88-119-52-148-20-133C-4-125 1-104 0-83C5-107 24-132 48-125C81-115 88-82 68-48C49-15 19 16 0 25Z" />
+              <path class="petal petal-middle" fill="url(#petalBack)" transform="rotate(225)" d="M0 25C-24 9-67-30-77-73C-88-119-52-148-20-133C-4-125 1-104 0-83C5-107 24-132 48-125C81-115 88-82 68-48C49-15 19 16 0 25Z" />
+              <path class="petal petal-middle" fill="url(#petalLight)" transform="rotate(270)" d="M0 25C-24 9-67-30-77-73C-88-119-52-148-20-133C-4-125 1-104 0-83C5-107 24-132 48-125C81-115 88-82 68-48C49-15 19 16 0 25Z" />
+              <path class="petal petal-middle" fill="url(#petalRose)" transform="rotate(315)" d="M0 25C-24 9-67-30-77-73C-88-119-52-148-20-133C-4-125 1-104 0-83C5-107 24-132 48-125C81-115 88-82 68-48C49-15 19 16 0 25Z" />
+            </g>
+
+            <g class="petal-ring petal-ring-inner" transform="translate(180 174) rotate(12) scale(.43)">
+              <path class="petal petal-inner" fill="url(#petalRose)" d="M0 25C-24 9-67-30-77-73C-88-119-52-148-20-133C-4-125 1-104 0-83C5-107 24-132 48-125C81-115 88-82 68-48C49-15 19 16 0 25Z" />
+              <path class="petal petal-inner" fill="url(#petalLight)" transform="rotate(60)" d="M0 25C-24 9-67-30-77-73C-88-119-52-148-20-133C-4-125 1-104 0-83C5-107 24-132 48-125C81-115 88-82 68-48C49-15 19 16 0 25Z" />
+              <path class="petal petal-inner" fill="url(#petalBack)" transform="rotate(120)" d="M0 25C-24 9-67-30-77-73C-88-119-52-148-20-133C-4-125 1-104 0-83C5-107 24-132 48-125C81-115 88-82 68-48C49-15 19 16 0 25Z" />
+              <path class="petal petal-inner" fill="url(#petalRose)" transform="rotate(180)" d="M0 25C-24 9-67-30-77-73C-88-119-52-148-20-133C-4-125 1-104 0-83C5-107 24-132 48-125C81-115 88-82 68-48C49-15 19 16 0 25Z" />
+              <path class="petal petal-inner" fill="url(#petalLight)" transform="rotate(240)" d="M0 25C-24 9-67-30-77-73C-88-119-52-148-20-133C-4-125 1-104 0-83C5-107 24-132 48-125C81-115 88-82 68-48C49-15 19 16 0 25Z" />
+              <path class="petal petal-inner" fill="url(#petalBack)" transform="rotate(300)" d="M0 25C-24 9-67-30-77-73C-88-119-52-148-20-133C-4-125 1-104 0-83C5-107 24-132 48-125C81-115 88-82 68-48C49-15 19 16 0 25Z" />
+            </g>
+
+            <g class="stamen-center" transform="translate(180 174)">
+              <circle class="stamen-base" r="21" />
+              <path d="M0 10C-2 1-10-7-20-13M0 10C-5 0-5-11-10-23M0 10C-1 0 2-14 1-27M0 10C3 2 10-10 14-22M0 10C7 5 18-1 24-10M0 10C-10 2-19 4-27 1M0 10C9 4 15 9 25 8M0 10C-4 2-5 11-12 22M0 10C4 2 7 13 11 24" />
+              <g class="stamen-anthers">
+                <circle cx="-20" cy="-13" r="3.4" /><circle cx="-10" cy="-23" r="3.2" />
+                <circle cx="1" cy="-27" r="3.4" /><circle cx="14" cy="-22" r="3.2" />
+                <circle cx="24" cy="-10" r="3.4" /><circle cx="-27" cy="1" r="3.1" />
+                <circle cx="25" cy="8" r="3.1" /><circle cx="-12" cy="22" r="3.2" />
+                <circle cx="11" cy="24" r="3.2" />
+                <circle cx="-31" cy="16" r="3.2" /><circle cx="-28" cy="29" r="3.2" />
+                <circle cx="-18" cy="-29" r="3.1" /><circle cx="10" cy="-31" r="3.2" />
+                <circle cx="24" cy="-26" r="3.1" /><circle cx="31" cy="18" r="3.2" />
+                <circle cx="26" cy="30" r="3.2" /><circle cx="-1" cy="39" r="3.1" />
+                <circle cx="-31" cy="-12" r="3.1" />
+              </g>
+              <path class="stamen-extra" d="M0 10C-2 12-17 9-31 16M0 10C-4 16-23 24-28 29M0 10C-6 4-14-18-18-29M0 10C1 3 8-17 10-31M0 10C5 4 19-16 24-26M0 10C8 7 23 13 31 18M0 10C9 13 20 24 26 30M0 10C-2 19-2 31-1 39M0 10C-9 1-23-8-31-12" />
+            </g>
+          </g>
+        </svg>

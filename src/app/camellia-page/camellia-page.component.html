@@ -1,0 +1,35 @@
+<main class="camellia-page">
+  <section class="camellia-scene" aria-label="Camellia">
+    <app-garden-background />
+
+    @if (presses() > 0 && !letterOpen()) {
+      <div class="press-counter" aria-live="polite">{{ remainingPresses() }}</div>
+    }
+
+    <div class="flower-area">
+      <button
+        class="camellia-button"
+        [class.is-pressed]="presses() > 0"
+        [class.is-open]="letterOpen()"
+        [class.is-animating]="isAnimating()"
+        [class.press-phase-a]="pressPhase() === 'a'"
+        [class.press-phase-b]="pressPhase() === 'b'"
+        type="button"
+        aria-label="Open the hidden letter in the camellia"
+        (click)="pressCamellia()"
+      >
+        <span class="bloom-ripple" aria-hidden="true"></span>
+        <span class="flower-shadow" aria-hidden="true"></span>
+        <app-camellia-flower
+          [isOpen]="letterOpen()"
+          [isAnimating]="isAnimating()"
+          [pressPhase]="pressPhase()"
+        />
+      </button>
+    </div>
+  </section>
+
+  @if (letterOpen()) {
+    <app-camellia-letter (closed)="closeLetter()" />
+  }
+</main>

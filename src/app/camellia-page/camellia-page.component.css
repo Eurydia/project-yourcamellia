@@ -1,0 +1,120 @@
+:host {
+  display: block;
+  min-height: 100%;
+}
+
+.camellia-page {
+  position: relative;
+  width: 100%;
+  height: 100svh;
+  min-height: 100svh;
+  overflow: hidden;
+  isolation: isolate;
+  color: #514943;
+  background:
+    radial-gradient(circle at 50% 40%, rgba(255, 253, 246, .84), transparent 35rem),
+    radial-gradient(circle at 13% 16%, rgba(166, 148, 119, .13), transparent 24rem),
+    radial-gradient(circle at 88% 77%, rgba(123, 145, 112, .12), transparent 28rem),
+    linear-gradient(180deg, #f4ecdf, #eee2d1);
+}
+
+.camellia-scene {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  margin: 0 auto;
+  display: grid;
+  place-items: center;
+}
+
+.flower-area {
+  position: relative;
+  z-index: 5;
+  width: min(76vw, 44svh, 33rem);
+}
+
+.camellia-button {
+  position: relative;
+  z-index: 5;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.camellia-button:focus-visible {
+  outline: 2px solid #8f3f4d;
+  outline-offset: .8rem;
+  border-radius: 50%;
+}
+
+.flower-shadow {
+  position: absolute;
+  right: 17%;
+  bottom: 3%;
+  left: 17%;
+  height: 1.2rem;
+  border-radius: 50%;
+  background: rgba(104, 83, 61, .12);
+  filter: blur(1.05rem);
+}
+
+.press-counter {
+  position: absolute;
+  z-index: 6;
+  top: 10%;
+  left: 50%;
+  display: grid;
+  width: 3.25rem;
+  height: 3.25rem;
+  place-items: center;
+  border: 1px solid rgba(122, 76, 45, .5);
+  border-radius: 50%;
+  color: #713b3f;
+  background: rgba(255, 250, 238, .88);
+  box-shadow: 0 .4rem 1.2rem rgba(78, 47, 39, .1);
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 1.35rem;
+  transform: translateX(-50%);
+  animation: counter-in 180ms ease-out both;
+}
+
+.bloom-ripple {
+  position: absolute;
+  z-index: 0;
+  top: 20%;
+  left: 50%;
+  width: 42%;
+  aspect-ratio: 1;
+  border: 2px solid rgba(166, 74, 88, .58);
+  border-radius: 50%;
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+}
+
+.camellia-button.is-animating .bloom-ripple {
+  animation: bloom-ripple .28s ease-out both;
+}
+
+@media (max-width: 36rem) {
+  .camellia-scene { height: 100%; min-height: 0; }
+  .flower-area { width: min(82vw, 44svh, 27rem); }
+  .press-counter { top: 8%; }
+}
+
+@keyframes counter-in {
+  from { opacity: 0; transform: translateX(-50%) translateY(-.5rem) scale(.8); }
+  to { opacity: 1; transform: translateX(-50%) translateY(0) scale(1); }
+}
+
+@keyframes bloom-ripple {
+  0% { opacity: 0; transform: translate(-50%, -50%) scale(.68); }
+  20% { opacity: .78; }
+  100% { opacity: 0; transform: translate(-50%, -50%) scale(1.65); }
+}
