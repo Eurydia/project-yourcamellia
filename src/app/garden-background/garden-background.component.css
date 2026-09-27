@@ -87,6 +87,62 @@
   bottom: 34px;
 }
 
+.garden-corner,
+.garden-sprig {
+  position: absolute;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.3;
+  color: #5f6c59;
+  opacity: 0.6;
+}
+
+.garden-corner {
+  width: clamp(72px, 7vw, 108px);
+  aspect-ratio: 1;
+}
+
+.garden-corner--top-left {
+  top: 42px;
+  left: 42px;
+}
+
+.garden-corner--top-right {
+  top: 42px;
+  right: 42px;
+  transform: scaleX(-1);
+}
+
+.garden-corner--bottom-left {
+  bottom: 42px;
+  left: 42px;
+  transform: scaleY(-1);
+}
+
+.garden-corner--bottom-right {
+  right: 42px;
+  bottom: 42px;
+  transform: scale(-1);
+}
+
+.garden-sprig {
+  top: 50%;
+  width: clamp(58px, 5vw, 80px);
+  height: clamp(150px, 20svh, 210px);
+}
+
+.garden-sprig--left {
+  left: clamp(70px, 7vw, 120px);
+  transform: translateY(-50%);
+}
+
+.garden-sprig--right {
+  right: clamp(70px, 7vw, 120px);
+  transform: translateY(-50%) scaleX(-1);
+}
+
 @media (max-width: 620px) {
   .garden-background {
     background-size:
@@ -117,5 +173,29 @@
 
   .garden-flourish--bottom {
     bottom: 25px;
+  }
+
+  .garden-corner--top-left {
+    top: 30px;
+    left: 30px;
+  }
+
+  .garden-corner--top-right {
+    top: 30px;
+    right: 30px;
+  }
+
+  .garden-corner--bottom-left {
+    bottom: 30px;
+    left: 30px;
+  }
+
+  .garden-corner--bottom-right {
+    right: 30px;
+    bottom: 30px;
+  }
+
+  .garden-sprig {
+    display: none;
   }
 }
