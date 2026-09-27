@@ -1,13 +1,47 @@
 <main class="camellia-page">
-  <section class="camellia-scene" aria-label="Camellia">
+  <section #scene class="camellia-scene" aria-label="Camellia">
     <app-garden-background />
 
-    @if (presses() > 0 && !letterOpen()) {
-      <div class="press-counter" aria-live="polite">{{ remainingPresses() }}</div>
-    }
+    <div class="confetti-layer" aria-hidden="true">
+      @for (burst of confettiBursts(); track burst.id) {
+        @for (piece of burst.pieces; track piece.id) {
+          <i
+            class="confetti-piece"
+            [class.is-petal]="piece.shape === 'petal'"
+            [class.is-ribbon]="piece.shape === 'ribbon'"
+            [style.left.%]="piece.x"
+            [style.top.%]="0"
+            [style.--drift.px]="piece.drift"
+            [style.--delay.ms]="piece.delay"
+            [style.--duration.ms]="piece.duration"
+            [style.--rotation.deg]="piece.rotation"
+            [style.--confetti-color]="piece.color"
+            [style.--piece-size.px]="piece.size"
+          ></i>
+        }
+      }
+    </div>
+
+    <button
+      class="sound-toggle"
+      type="button"
+      [attr.aria-label]="sound.muted() ? 'Unmute flower sounds' : 'Mute flower sounds'"
+      [attr.title]="sound.muted() ? 'Unmute sounds' : 'Mute sounds'"
+      (click)="sound.toggleMuted()"
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M11 5 6 9H3v6h3l5 4V5Z" />
+        @if (sound.muted()) {
+          <path d="m16 9 5 6m0-6-5 6" />
+        } @else {
+          <path d="M15 9a5 5 0 0 1 0 6m3-9a9 9 0 0 1 0 12" />
+        }
+      </svg>
+    </button>
 
     <div class="flower-area">
       <button
+        #flowerButton
         class="camellia-button"
         [class.is-pressed]="presses() > 0"
         [class.is-open]="letterOpen()"
@@ -18,8 +52,6 @@
         aria-label="Open the hidden letter in the camellia"
         (click)="pressCamellia()"
       >
-        <span class="bloom-ripple" aria-hidden="true"></span>
-        <span class="flower-shadow" aria-hidden="true"></span>
         <app-camellia-flower
           [isOpen]="letterOpen()"
           [isAnimating]="isAnimating()"
